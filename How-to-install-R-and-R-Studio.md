@@ -27,5 +27,5 @@ Step5: **install package in R Studio-server**
 * install.packages('gridExtra')
 * install.packages('grid')
 
-![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190106_TF_4.png)
+![result link](https://github.com/ivan0124/python-programming/blob/master/images/R_20190312_3.png)
 
