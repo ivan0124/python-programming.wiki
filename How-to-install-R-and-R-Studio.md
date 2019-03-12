@@ -23,4 +23,7 @@ Step5: **install package in R Studio-server**
 * install.packages('reshape2')
 * install.packages('scales')
 * install.packages('proto')
+* install.packages('readr') # CSV file I/O, e.g. the read_csv function
+* install.packages('gridExtra')
+* install.packages('grid')
 
