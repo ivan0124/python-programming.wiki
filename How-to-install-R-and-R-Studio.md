@@ -16,6 +16,8 @@ Step3: **Install R Studio-server on Ubuntu 16.04**
 Step4: **Launch R Studio-server start**
 * `$rstudio-server start`
 
+![result link](https://github.com/ivan0124/python-programming/blob/master/images/R_20190312_4.png)
+
 Step5: **install package in R Studio-server**
 * install.packages('plyr')
 * install.packages('digest')
