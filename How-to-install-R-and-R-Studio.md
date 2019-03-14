@@ -14,8 +14,8 @@ Step3: **Install R Studio-server on Ubuntu 16.04**
 * `$sudo gdebi rstudio-server-1.0.136-amd64.deb`
 
 Step4: **Launch R Studio-server start**
-* `$rstudio-server start`
-
+* Method1: `$rstudio-server start`
+* Method2:
 ![result link](https://github.com/ivan0124/python-programming/blob/master/images/R_20190312_4.png)
 
 Step5: **install package in R Studio-server**
