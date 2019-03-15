@@ -29,6 +29,7 @@ Step5: **install package in R Studio-server**
 * install.packages('gridExtra')
 * install.packages('grid')
 * install.packages('GGally')
+* install.packages('qcc')
 
 ![result link](https://github.com/ivan0124/python-programming/blob/master/images/R_20190312_3.png)
 
