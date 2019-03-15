@@ -28,6 +28,7 @@ Step5: **install package in R Studio-server**
 * install.packages('readr') # CSV file I/O, e.g. the read_csv function
 * install.packages('gridExtra')
 * install.packages('grid')
+* install.packages('GGally')
 
 ![result link](https://github.com/ivan0124/python-programming/blob/master/images/R_20190312_3.png)
 
